@@ -1,0 +1,20 @@
+{
+  "mesh": {
+    "pdr": 98.32985386221294,
+    "corruption_rate": 1.6701461377870561,
+    "avg_latency_ms": 638.1985426751592,
+    "avg_energy_J": 0.15808263876665252
+  },
+  "p2p": {
+    "pdr": 39.0,
+    "corruption_rate": 1.0,
+    "avg_latency_ms": 318.87359999999995,
+    "avg_energy_J": 0.0806424774656
+  },
+  "satellite": {
+    "pdr": 59.82905982905983,
+    "corruption_rate": 2.8034188034188037,
+    "avg_latency_ms": 2079.1295999999998,
+    "avg_energy_J": 0.24979603804160003
+  }
+}
