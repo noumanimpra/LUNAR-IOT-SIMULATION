@@ -195,13 +195,17 @@ All scenarios use `numpy.random.seed(42)` by default. Passing `--seed <N>` to `m
 If you use this simulation framework, please cite:
 
 ```bibtex
-@inproceedings{impraim2025lunar,
-  title     = {A Comparative Evaluation of LoRa Mesh, Peer-to-Peer and Satellite
-               Communication Systems for Lunar IoT Applications},
-  author    = {Nteli-Impraim, Nouman and Bayrak, {\c{S}}eng\"{u}l},
-  booktitle = {IEEE ...},
-  year      = {2026}
-}
+@INPROCEEDINGS{11672553,
+  author={Impraim, Nouman Nteli and Bayrak, Şengül},
+  booktitle={2026 11th International Conference on Recent Advances in Air and Space Technologies (RAST)}, 
+  title={A Comparative Evaluation of LoRa Mesh, Peer-to-Peer and Satellite Communication Systems for Lunar IoT Applications}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Moon;Internet of Things;Architecture;Computer architecture;Modeling;Distance measurement;Energy;LoRa;Mesh networks;Satellites;LoRa;lunar communications;mesh networks;internet of things;space infrastructure;radiation effects},
+  doi={10.1109/RAST69551.2026.11672553}}
+
 ```
 
 ---
